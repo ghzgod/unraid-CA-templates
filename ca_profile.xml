@@ -1,0 +1,12 @@
+<CommunityApplications>
+  <Profile>
+Unraid plugins maintained by ghzgod.
+
+**Unraid Modern App Store** restyles the Apps page into a modern, sortable grid and adds GitHub star counts, trending, and download figures to the Community Applications catalog. It never modifies Community Applications: everything is layered on top and scoped to its own markup, so turning the modern view off, or uninstalling, returns the Apps page to stock.
+
+**Docker Page Speedup** makes the Docker page load faster on servers with a large number of containers, and cuts the CPU and GPU load the page generates while it is open. Its changes are made to the copy of the webGUI held in RAM, are verified before being kept, and are reverted on uninstall.
+
+This repository holds only the Community Applications metadata. Each plugin's source, README and issue tracker live in its own repository, linked from the entries above.
+  </Profile>
+  <WebPage>https://github.com/ghzgod/unraid-ca-templates</WebPage>
+</CommunityApplications>
