@@ -7,7 +7,7 @@ source, README and issue tracker live.
 | Plugin | What it does | Source |
 |---|---|---|
 | [Unraid Modern App Store](plugins/modern.appstore.xml) | A modern, sortable front-end for the Apps page, with GitHub star counts, trending and full-catalog sorting. | [unraid-modern-appstore](https://github.com/ghzgod/unraid-modern-appstore) |
-| [Docker Page Speedup](plugins/docker.page.speedup.xml) | Makes the Docker page load faster on servers with many containers and cuts the CPU and GPU load it generates. | [unraid-docker-page-speedup](https://github.com/ghzgod/unraid-docker-page-speedup) |
+| [Unraid Docker Page Speedup](plugins/docker.page.speedup.xml) | Makes the Docker page load faster on servers with many containers and cuts the CPU and GPU load it generates. | [unraid-docker-page-speedup](https://github.com/ghzgod/unraid-docker-page-speedup) |
 
 ## Layout
 
