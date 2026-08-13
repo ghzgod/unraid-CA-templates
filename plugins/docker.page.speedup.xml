@@ -13,6 +13,8 @@
 
   <Category>Tools:Utilities</Category>
 
+  <Icon>https://raw.githubusercontent.com/ghzgod/unraid-docker-page-speedup/main/icon.png</Icon>
+
   <IconFA>bolt</IconFA>
 
   <License>MIT</License>

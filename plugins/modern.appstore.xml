@@ -13,6 +13,8 @@
 
   <Category>Tools:Utilities</Category>
 
+  <Icon>https://raw.githubusercontent.com/ghzgod/unraid-modern-appstore/main/icon.png</Icon>
+
   <IconFA>star</IconFA>
 
   <License>MIT</License>
