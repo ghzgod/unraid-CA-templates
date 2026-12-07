@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>Highbarr</Name>
+  <Repository>ghcr.io/ghzgod/highbarr:latest</Repository>
+  <Registry>https://github.com/ghzgod/highbarr/pkgs/container/highbarr</Registry>
+  <Network>bridge</Network>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/ghzgod/highbarr/issues</Support>
+  <Project>https://github.com/ghzgod/highbarr</Project>
+  <ReadMe>https://github.com/ghzgod/highbarr#readme</ReadMe>
+  <Overview>Filters Radarr and Sonarr import lists by ratings. Highbarr reads the import lists you already have, scores every title from IMDb, TMDb, Rotten Tomatoes and Metacritic with a vote-count confidence pull, and hands Radarr or Sonarr only the titles that pass a rating profile you set. Each list can be Off, Preview (see what would pass without changing anything) or Filtering (Highbarr adds a Custom List that serves the filtered feed). Rejected titles stay visible so you can allow them or add them to Import List Exclusions. The interface follows Radarr's own layout and wording.</Overview>
+  <Category>MediaApp:Video Tools:Utilities</Category>
+  <WebUI>http://[IP]:[PORT:7676]/</WebUI>
+  <Icon>https://raw.githubusercontent.com/ghzgod/highbarr/main/assets/icon.png</Icon>
+  <License>GPL-3.0</License>
+  <Config Name="Web UI Port" Target="7676" Default="7676" Mode="tcp" Description="Port for the web interface." Type="Port" Display="always" Required="true" Mask="false">7676</Config>
+  <Config Name="Config" Target="/config" Default="/mnt/user/appdata/highbarr" Mode="rw" Description="Database, settings and backups. Backups contain your Radarr and Sonarr API keys." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/highbarr</Config>
+  <Config Name="Radarr URL" Target="RADARR_URL" Default="" Mode="" Description="Address Highbarr uses to reach Radarr, for example http://your-server-ip:7878. Optional, can be set later under Settings, Connections." Type="Variable" Display="always" Required="false" Mask="false"/>
+  <Config Name="Radarr API Key" Target="RADARR_API_KEY" Default="" Mode="" Description="Radarr, Settings, General, API Key. Optional, can be set later in the UI." Type="Variable" Display="always" Required="false" Mask="true"/>
+  <Config Name="Sonarr URL" Target="SONARR_URL" Default="" Mode="" Description="Address Highbarr uses to reach Sonarr, for example http://your-server-ip:8989. Optional." Type="Variable" Display="always" Required="false" Mask="false"/>
+  <Config Name="Sonarr API Key" Target="SONARR_API_KEY" Default="" Mode="" Description="Sonarr, Settings, General, API Key. Optional." Type="Variable" Display="always" Required="false" Mask="true"/>
+  <Config Name="Public URL" Target="HIGHBARR_PUBLIC_URL" Default="" Mode="" Description="Address Radarr and Sonarr use to read Highbarr's filtered feeds, for example http://your-server-ip:7676. It must be reachable from the Radarr and Sonarr containers." Type="Variable" Display="always" Required="false" Mask="false"/>
+  <Config Name="PUID" Target="PUID" Default="99" Mode="" Description="User ID that owns /config and runs the app." Type="Variable" Display="advanced" Required="false" Mask="false">99</Config>
+  <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="Group ID that owns /config and runs the app." Type="Variable" Display="advanced" Required="false" Mask="false">100</Config>
+</Container>
