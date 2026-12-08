@@ -9,6 +9,8 @@ Unraid plugins and containers maintained by ghzgod.
 
 **Highbarr** filters Radarr and Sonarr import lists by ratings, so only titles that pass a rating profile you set reach your library. Its interface follows Radarr's own layout and wording.
 
+**Signal Notification** sends Unraid's system notifications to a Signal group through a signal-cli instance you run, with group selection and a test button on its settings page.
+
 This repository holds only the Community Applications metadata. Each app's source, README and issue tracker live in its own repository, linked from the entries above.
   </Profile>
   <WebPage>https://github.com/ghzgod/unraid-CA-templates</WebPage>

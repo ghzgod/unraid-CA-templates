@@ -1,0 +1,23 @@
+<Plugin>
+  <Name>Signal Notification</Name>
+
+  <Overview>Sends Unraid's system notifications to a Signal group. It adds Signal as an agent under Settings, Notifications, next to the built-in ones, so array warnings, disk errors, parity results and anything else Unraid notifies about arrive in Signal. It talks to a signal-cli instance you already run, either ghcr.io/asamk/signal-cli in JSON-RPC daemon mode or bbernhard/signal-cli-rest-api, and works out which of the two it is reaching on its own. It can find a signal-cli container running on the same server, so the address is often filled in for you. The settings page lists your Signal groups in a dropdown, can create a new group, and has a button that sends a test message, so you can see a notification arrive before saving. Messages go only to the signal-cli address you set; the plugin contacts no other service.</Overview>
+
+  <PluginURL>https://raw.githubusercontent.com/ghzgod/signal-notification-unraid/main/signal-notification.plg</PluginURL>
+
+  <PluginAuthor>ghzgod</PluginAuthor>
+
+  <Project>https://github.com/ghzgod/signal-notification-unraid</Project>
+
+  <Support>https://forums.unraid.net/topic/197144-signal-notification-agent/</Support>
+
+  <ReadMe>https://raw.githubusercontent.com/ghzgod/signal-notification-unraid/main/README.md</ReadMe>
+
+  <Requires>A running signal-cli instance (ghcr.io/asamk/signal-cli or bbernhard/signal-cli-rest-api) with a registered Signal number.</Requires>
+
+  <Category>Tools:Utilities</Category>
+
+  <Icon>https://raw.githubusercontent.com/ghzgod/signal-notification-unraid/main/src/usr/local/emhttp/plugins/signal-notification/images/signal-notification.png</Icon>
+
+  <IconFA>bell</IconFA>
+</Plugin>
